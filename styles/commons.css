@@ -203,3 +203,238 @@ ul.options-nav {
 .section-container {
   height: 100vh;
 }
+
+/* Cloud native skills (SVG logos) and certification badges.
+   Side by side on wide screens so the panel still fits a ~650px tall viewport. */
+.skills-content .cloud-native {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0;
+  padding: 0 10px 8px;
+}
+.skills-content .cloud-skills {
+  flex: 0 0 45%;
+  display: flex;
+  justify-content: space-around;
+}
+.skills-content .skill-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 4px;
+}
+.skills-content .skill-logo img {
+  width: 44px;
+  height: 44px;
+}
+.skills-content .skill-logo span {
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.75);
+}
+.skills-content .certifications {
+  flex: 1 1 auto;
+  text-align: center;
+}
+.skills-content .certifications-title {
+  font-size: 1.2rem;
+  margin: 0 0 6px;
+}
+.skills-content .certifications .chip {
+  font-size: 12px;
+  font-weight: 500;
+  height: 28px;
+  line-height: 28px;
+  margin: 0 3px 6px 0;
+}
+.skills-content .certifications .chip img {
+  height: 28px;
+  width: 28px;
+}
+.skills-content .certifications .chip.kubestronaut {
+  background-color: #326CE5;
+  color: #ffffff;
+}
+.skills-content .certifications .chip.kubestronaut img {
+  background-color: #ffffff;
+  padding: 3px;
+}
+
+@media (max-width: 800px) {
+  .skills-content .cloud-native {
+    display: block;
+    padding: 0 6px 6px;
+  }
+  .skills-content .cloud-skills {
+    margin-bottom: 6px;
+  }
+  .skills-content .skill-logo {
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 2px;
+  }
+  .skills-content .skill-logo img {
+    width: 32px;
+    height: 32px;
+  }
+  .skills-content .skill-logo span {
+    font-size: 11px;
+  }
+}
+
+/* Labs: the four cards always fit inside the section (no inner scrollbar).
+   The list fills the space between the title and the next arrow (at 85vh):
+   a 2x2 grid on wide screens, one column of compact cards on phones. */
+#labs > .col,
+#labs > .col > .section {
+  height: 100%;
+}
+#labs > .col > .section {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 15vh; /* room for the next arrow, which sits at 85vh */
+}
+#labs .labs-title {
+  flex: none;
+}
+#labs .labs-list {
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: 560px; /* on tall screens keep the cards together, centred */
+  align-self: center;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 16px 32px;
+  width: 90%;
+  margin: auto; /* centred in the free space when max-height applies */
+  padding: 8px 0;
+}
+#labs .lab-content {
+  width: auto;
+  margin: 0;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e8eaf6;
+}
+#labs .lab-media {
+  flex: 0 0 120px;
+  display: flex;
+  justify-content: center;
+}
+#labs .lab-media > .sprite,
+#labs .lab-media > .lab-logo {
+  flex: none; /* keep the image's own size, never squeeze it */
+}
+#labs .lab-media.lab-video {
+  flex: 0 0 42%;
+  max-width: 360px;
+  aspect-ratio: 16 / 9;
+}
+#labs .lab-video iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+#labs .lab-logo {
+  width: 64px;
+  height: 64px;
+}
+#labs .lab-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+#labs .lab-title {
+  font-size: 1.4rem;
+  margin: 0 0 4px;
+}
+#labs .lab-description,
+#labs .technologies {
+  font-size: 14px;
+  margin: 0 0 4px;
+}
+#labs .source-lab {
+  text-align: right;
+}
+#labs .source-lab .material-icons {
+  font-size: 18px;
+  vertical-align: middle;
+}
+
+@media (max-width: 800px) {
+  #labs .labs-list {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    width: 92%;
+    margin-top: 12px;
+    padding: 0;
+  }
+  #labs .lab-content {
+    gap: 10px;
+    padding: 4px 0;
+  }
+  #labs .lab-media {
+    flex: 0 0 72px;
+  }
+  #labs .lab-media.lab-video {
+    flex: 0 0 112px;
+  }
+  /* styles/mobile/commons.css swaps these for tiny thumbnails; in the lab
+     cards use the full images, scaled down */
+  #labs .lab-media .space-traveller {
+    width: 100px; height: 71px; background-position: -393px -143px;
+  }
+  #labs .lab-media .trends {
+    width: 100px; height: 100px; background-position: -540px -60px;
+  }
+  #labs .lab-media .sprite {
+    zoom: 0.6;
+  }
+  #labs .lab-logo {
+    width: 44px;
+    height: 44px;
+  }
+  #labs .lab-title {
+    font-size: 1rem;
+    margin: 0 0 2px;
+  }
+  #labs .lab-description,
+  #labs .technologies {
+    font-size: 12px;
+    margin: 0 0 2px;
+  }
+  /* keep long descriptions to two lines on small screens */
+  #labs .lab-description {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  #labs .source-lab {
+    font-size: 12px;
+  }
+  #labs .source-lab .material-icons {
+    font-size: 16px;
+  }
+}
+
+/* X (formerly Twitter) contact icon */
+.x-social {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background: url(../assets/social/x.svg) center / contain no-repeat;
+}
+@media (max-width: 800px) {
+  .x-social {
+    width: 20px;
+    height: 20px;
+  }
+}

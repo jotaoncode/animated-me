@@ -36,11 +36,9 @@ _.extend(educationScene, {
       .then(wizardHatActor.dropWand.bind(wizardHatActor), self.endAnimation.bind(self))
       .then(wandActor.start.bind(wandActor), self.endAnimation.bind(self))
       .then(wizardHatActor.hatStayAlive.bind(wizardHatActor), self.endAnimation.bind(self))
-      .then(wandActor.sendMagic.bind(wandActor), self.endAnimation.bind(self))
+      .then(wandActor.sendMagicStream.bind(wandActor), self.endAnimation.bind(self))
       .then(magicBlastActor.showEducationCardUtn.bind(magicBlastActor), self.endAnimation.bind(self))
-      .then(wandActor.wandStayAlive.bind(wandActor), self.endAnimation.bind(self))
       .then(educationActor.showUtn.bind(educationActor), self.endAnimation.bind(self))
-      .then(wandActor.sendMagic.bind(wandActor), self.endAnimation.bind(self))
       .then(magicBlastActor.showEducationCardCambridge.bind(magicBlastActor), self.endAnimation.bind(self))
       .then(educationActor.showCambridge.bind(educationActor), self.endAnimation.bind(self))
       .then(wandActor.finish.bind(wandActor), self.endAnimation.bind(self))
@@ -54,6 +52,6 @@ _.extend(educationScene, {
       .catch(function () {
         console.log(arguments);
       }).done();
-    }, 1000);
+    }, scaleTime(1000));
   }
 });

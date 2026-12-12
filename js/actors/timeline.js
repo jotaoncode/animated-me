@@ -1,3 +1,10 @@
+// Today's date in the "YYYY,MM,DD" format TimelineJS expects, for ongoing positions.
+function timelineToday() {
+  var d = new Date();
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  return d.getFullYear() + ',' + pad(d.getMonth() + 1) + ',' + pad(d.getDate());
+}
+
 var timeLine = {
   "timeline":  {
     "headline":"Timeline",
@@ -113,6 +120,36 @@ var timeLine = {
       "endDate":"2015,05,01",
       "headline":"Etermax: Support",
       "text":"<p>Developer. Technologies: Backbone Marionette 2.4.2 Grunt Less Nodejs AmazonSes Mocha Chai. Support and Help for all client games, client view with backend of nodejs for email support services.</p>"
+    }, {
+      "startDate":"2016,01,01",
+      "endDate":"2016,08,01",
+      "headline":"Belatrix: Frontend Engineer",
+      "text":"<p>Frontend Engineer. Project: AOL.</p>"
+    }, {
+      "startDate":"2016,04,01",
+      "endDate":"2020,01,01",
+      "headline":"Thinkful: Mentor",
+      "text":"<p>Mentor for Full Stack Engineering students who want to start working in this career.</p>"
+    }, {
+      "startDate":"2016,08,01",
+      "endDate":"2018,10,01",
+      "headline":"Dreamlines: Software Engineer",
+      "text":"<p>Software Engineer. Frontend with React and Redux. Backend with Node.js and Scala with actors, as well as functional programming.</p>"
+    }, {
+      "startDate":"2018,10,01",
+      "endDate":"2021,10,01",
+      "headline":"Rebelle StyleRemains: Software Engineer",
+      "text":"<p>Software Engineer for e-commerce. Frontend with React and Redux. Backend with Node.js. Infrastructure with Google Cloud, Kubernetes and Varnish.</p>"
+    }, {
+      "startDate":"2021,10,01",
+      "endDate":"2023,06,01",
+      "headline":"Smartly.io",
+      "text":"<p>Frontend with React and Redux. Backend with Node.js. Infrastructure with more than 200 Kubernetes nodes.</p>"
+    }, {
+      "startDate":"2024,05,01",
+      "endDate":timelineToday(),
+      "headline":"Cybus",
+      "text":"<p>IIoT for companies like Porsche, Volkswagen, Miele and Varta, with communication protocols such as OPC UA and MQTT depending on the company. Go and Node.js in conjunction with Kubernetes.</p>"
     }],
     "era": [{
       "startDate":"2008,08,01",
@@ -134,6 +171,31 @@ var timeLine = {
       "endDate":"2015,09,16",
       "headline":"Etermax",
       "tag":"Etermax"
+    }, {
+      "startDate":"2016,01,01",
+      "endDate":"2016,08,01",
+      "headline":"Belatrix",
+      "tag":"Belatrix"
+    }, {
+      "startDate":"2016,08,01",
+      "endDate":"2018,10,01",
+      "headline":"Dreamlines",
+      "tag":"Dreamlines"
+    }, {
+      "startDate":"2018,10,01",
+      "endDate":"2021,10,01",
+      "headline":"Rebelle StyleRemains",
+      "tag":"Rebelle StyleRemains"
+    }, {
+      "startDate":"2021,10,01",
+      "endDate":"2023,06,01",
+      "headline":"Smartly.io",
+      "tag":"Smartly.io"
+    }, {
+      "startDate":"2024,05,01",
+      "endDate":timelineToday(),
+      "headline":"Cybus",
+      "tag":"Cybus"
     }]
   }
 };

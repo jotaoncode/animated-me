@@ -23,7 +23,7 @@ _.extend(welcomeUserActor, {
       var speed = $(path).attr('data-speed');
       var delay = $(path).attr('data-delay');
       transStarted++;
-      $(path).css('transition', 'stroke-dashoffset ' + speed + 'ms ' + delay + 'ms linear')
+      $(path).css('transition', 'stroke-dashoffset ' + scaleTime(speed) + 'ms ' + scaleTime(delay) + 'ms linear')
              .attr('stroke-dashoffset', '0');
       $(path).one('webkitTransitionEnd transitionend oTransitionEnd MSTransitionEnd', function () {
         transStarted--;

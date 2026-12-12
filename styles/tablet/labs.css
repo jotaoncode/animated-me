@@ -23,7 +23,7 @@
     font-style: italic;
   }
   #hat.hat.labs-scene {
-    bottom: -400vh;
+    bottom: -300vh;
     left:2vw;
     width: 5vw;
     opacity: 0;
@@ -31,7 +31,7 @@
   #wand.labs-scene {
     opacity: 0;
     position: absolute;
-    bottom: -400vh;
+    bottom: -300vh;
     left:3vw;
     width: 3vw;
     z-index: 0;
@@ -84,7 +84,7 @@
   }
   @-webkit-keyframes showWandLabs {
     0%   {
-      -webkit-transform: translate(0, -70vh) rotate(0);
+      -webkit-transform: translate(var(--wand-home-x, 0px), var(--wand-home-y, -70vh)) rotate(0);
       opacity: 1;
     }
     100% {
@@ -98,7 +98,7 @@
       opacity: 1;
     }
     100% {
-      -webkit-transform: translate(0, -70vh) rotate(0);
+      -webkit-transform: translate(var(--wand-home-x, 0px), var(--wand-home-y, -70vh)) rotate(0);
       opacity: 0;
     }
   }
@@ -124,28 +124,31 @@
     }
   }
   .send-magic.labs-scene {
-    -webkit-animation: sendMagicLabs 0.2s alternate 2 forwards;
+    -webkit-animation: sendMagicLabs calc(0.2s / var(--animation-speed, 1)) alternate 2 forwards;
+  }
+  .send-magic-stream.labs-scene {
+    -webkit-animation: sendMagicLabs calc(0.2s / var(--animation-speed, 1)) alternate infinite;
   }
   .wand-appear.labs-scene {
-    -webkit-animation: showWandLabs 0.9s forwards;
+    -webkit-animation: showWandLabs calc(0.9s / var(--animation-speed, 1)) forwards;
   }
   .wand-disappear.labs-scene {
-    -webkit-animation: hideWandLabs 0.9s forwards;
+    -webkit-animation: hideWandLabs calc(0.9s / var(--animation-speed, 1)) forwards;
   }
   .is-alive.wand.labs-scene{
-    -webkit-animation: wandAliveLabs 0.5s alternate 4 forwards;
+    -webkit-animation: wandAliveLabs calc(0.5s / var(--animation-speed, 1)) alternate 4 forwards;
   }
 
   .is-alive.hat.labs-scene{
-    -webkit-animation: hatAliveLabs 0.5s alternate infinite;
+    -webkit-animation: hatAliveLabs calc(0.5s / var(--animation-speed, 1)) alternate infinite;
   }
   .presentate-hat.labs-scene {
-    -webkit-animation: showHatLabs 1s forwards;
+    -webkit-animation: showHatLabs calc(1s / var(--animation-speed, 1)) forwards;
   }
   .hide-hat.labs-scene {
-    -webkit-animation: hideHatLabs 1s forwards;
+    -webkit-animation: hideHatLabs calc(1s / var(--animation-speed, 1)) forwards;
   }
   .drop-wand.labs-scene {
-    -webkit-animation: dropWandLabs 0.2s alternate 2 forwards;
+    -webkit-animation: dropWandLabs calc(0.2s / var(--animation-speed, 1)) alternate 2 forwards;
   }
 }

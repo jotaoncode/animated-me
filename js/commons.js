@@ -5,7 +5,7 @@ function finishAnimationAt(def, time) {
       return;
     }
     def.resolve();
-  }, time);
+  }, scaleTime(time));
 }
 function getVelocityCoordenatesToCenterElement($element, $fromEl) {
   var centerTop = ($element.height() * 0.5) + $element.offset().top;

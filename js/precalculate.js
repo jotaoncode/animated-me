@@ -7,10 +7,9 @@ cardActor.setElements({
   mailContact: $('.mail-contact span'),
   mailContactIcon: $('.mail-contact i'),
   activity: $('#profile-list > .activity > p'),
-  iconFacebook: $('.profile-icon-contact a > span.facebook'),
   iconLinkedin: $('.profile-icon-contact a > span.linkedin'),
   iconGit: $('.profile-icon-contact a > span.git-small'),
-  iconTwitter: $('.profile-icon-contact a > span.twitter'),
+  iconX: $('.profile-icon-contact a > span.x-social'),
   locationContact: $('.location-contact span'),
   locationContactIcon: $('.location-contact i')
 });
@@ -21,8 +20,7 @@ explotionActor.setElements({
 
 magicBlastActor.setElements({
   magicBlast : $('#magicblast'),
-  iconFacebook: $('#contact_card .profile-icon-contact>a>.facebook'),
-  iconTwitter: $('#contact_card .profile-icon-contact>a>.twitter'),
+  iconX: $('#contact_card .profile-icon-contact>a>.x-social'),
   iconLinkedin: $('#contact_card .profile-icon-contact>a>.linkedin'),
   iconGit: $('#contact_card .profile-icon-contact>a>.git-small')
 });
@@ -51,7 +49,9 @@ educationActor.setElements({
 });
 labsActor.setElements({
   trends: $('.labs-trends'),
-  spaceTraveller: $('.labs-space-traveller')
+  spaceTraveller: $('.labs-space-traveller'),
+  medilo: $('.labs-medilo'),
+  youtube: $('.labs-youtube')
 });
 animationCardScene.setElements({
   title: $('.education-title'),
@@ -73,12 +73,12 @@ skillsScene.setElements({
 educationScene.setElements({
   title: $('.education-title'),
   //skip: $('#skip-education-animation'),
-  nextPage: $('.next-page.article-3'),
-  backPage: $('.back-page.article-3')
+  nextPage: $(), // last page: no next arrow
+  backPage: $('.back-page.article-4')
 });
 labsScene.setElements({
   title: $('.labs-title'),
   //skip: $('#skip-labs-animation'),
-  nextPage: $('.next-page.article-4'),
-  backPage: $('.back-page.article-4')
+  nextPage: $('.next-page.article-3'),
+  backPage: $('.back-page.article-3')
 });

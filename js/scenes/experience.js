@@ -50,6 +50,6 @@ _.extend(experienceScene, {
         //self.els.skip.hide();
         self.finishedAnimation(scenes.experience);
       }).done();
-    }, 1000);
+    }, scaleTime(1000));
   }
 });

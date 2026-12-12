@@ -78,7 +78,7 @@
 
   .show-profile {
     position: relative;
-    -webkit-animation: showProfileList 3s forwards;
+    -webkit-animation: showProfileList calc(3s / var(--animation-speed, 1)) forwards;
   }
   .profile-list .activity {
     text-align: right;
@@ -298,7 +298,7 @@
   }
   @-webkit-keyframes showWandCard {
     0%   {
-      -webkit-transform: translate(0, -75vh) rotate(0);
+      -webkit-transform: translate(var(--wand-home-x, 0px), var(--wand-home-y, -75vh)) rotate(0);
       opacity: 1;
     }
     100% {
@@ -312,7 +312,7 @@
       opacity: 1;
     }
     100% {
-      -webkit-transform: translate(0, -75vh) rotate(0);
+      -webkit-transform: translate(var(--wand-home-x, 0px), var(--wand-home-y, -75vh)) rotate(0);
       opacity: 0;
     }
   }
@@ -342,36 +342,36 @@
     }
   }
   .send-magic {
-    -webkit-animation: sendMagicCard 0.2s alternate 2 forwards;
+    -webkit-animation: sendMagicCard calc(0.2s / var(--animation-speed, 1)) alternate 2 forwards;
   }
   .send-magic-icons {
-    -webkit-animation: sendMagicCard 0.4s alternate 8 forwards;
+    -webkit-animation: sendMagicCard calc(0.4s / var(--animation-speed, 1)) alternate 8 forwards;
   }
   .wand-appear {
-    -webkit-animation: showWandCard 0.9s forwards;
+    -webkit-animation: showWandCard calc(0.9s / var(--animation-speed, 1)) forwards;
   }
   .wand-disappear {
-    -webkit-animation: hideWandCard 0.9s forwards;
+    -webkit-animation: hideWandCard calc(0.9s / var(--animation-speed, 1)) forwards;
   }
   .is-alive.wand{
-    -webkit-animation: wandAliveCard 0.5s alternate 4 forwards;
+    -webkit-animation: wandAliveCard calc(0.5s / var(--animation-speed, 1)) alternate 4 forwards;
   }
   .write-welcome.wand{
-    -webkit-animation: writeWelcomeCard 0.5s alternate 6 forwards;
+    -webkit-animation: writeWelcomeCard calc(0.5s / var(--animation-speed, 1)) alternate 6 forwards;
   }
   .is-alive.hat{
-    -webkit-animation: hatAliveCard 0.5s alternate infinite;
+    -webkit-animation: hatAliveCard calc(0.5s / var(--animation-speed, 1)) alternate infinite;
   }
   .presentate-hat.card-scene {
-    -webkit-animation: showHatCard 1s forwards;
+    -webkit-animation: showHatCard calc(1s / var(--animation-speed, 1)) forwards;
   }
   .hide-hat {
-    -webkit-animation: hideHatCard 1s forwards;
+    -webkit-animation: hideHatCard calc(1s / var(--animation-speed, 1)) forwards;
   }
   .drop-wand {
-    -webkit-animation: dropWandCard 0.2s alternate 2 forwards;
+    -webkit-animation: dropWandCard calc(0.2s / var(--animation-speed, 1)) alternate 2 forwards;
   }
   .spin-appear {
-    -webkit-animation: spinAppearCard 0.5s forwards;
+    -webkit-animation: spinAppearCard calc(0.5s / var(--animation-speed, 1)) forwards;
   }
 }

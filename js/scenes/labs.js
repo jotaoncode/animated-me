@@ -35,13 +35,15 @@ _.extend(labsScene, {
       .then(wizardHatActor.dropWand.bind(wizardHatActor), self.endAnimation.bind(self))
       .then(wandActor.start.bind(wandActor), self.endAnimation.bind(self))
       .then(wizardHatActor.hatStayAlive.bind(wizardHatActor), self.endAnimation.bind(self))
-      .then(wandActor.sendMagic.bind(wandActor), self.endAnimation.bind(self))
+      .then(wandActor.sendMagicStream.bind(wandActor), self.endAnimation.bind(self))
       .then(magicBlastActor.createSpaceTraveller.bind(magicBlastActor), self.endAnimation.bind(self))
-      .then(wandActor.wandStayAlive.bind(wandActor), self.endAnimation.bind(self))
       .then(labsActor.showSpaceTraveller.bind(labsActor), self.endAnimation.bind(self))
-      .then(wandActor.sendMagic.bind(wandActor), self.endAnimation.bind(self))
       .then(magicBlastActor.createTrends.bind(magicBlastActor), self.endAnimation.bind(self))
       .then(labsActor.showTrends.bind(labsActor), self.endAnimation.bind(self))
+      .then(magicBlastActor.createMedilo.bind(magicBlastActor), self.endAnimation.bind(self))
+      .then(labsActor.showMedilo.bind(labsActor), self.endAnimation.bind(self))
+      .then(magicBlastActor.createYoutube.bind(magicBlastActor), self.endAnimation.bind(self))
+      .then(labsActor.showYoutube.bind(labsActor), self.endAnimation.bind(self))
       .then(wandActor.finish.bind(wandActor), self.endAnimation.bind(self))
       .then(wizardHatActor.finish.bind(wizardHatActor), self.endAnimation.bind(self))
       .then(function () {
@@ -53,6 +55,6 @@ _.extend(labsScene, {
       .catch(function () {
         console.log(arguments);
       }).done();
-    }, 1000);
+    }, scaleTime(1000));
   }
 });

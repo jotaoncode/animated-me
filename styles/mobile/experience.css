@@ -85,7 +85,7 @@
   }
   @-webkit-keyframes showWandExperience {
     0%   {
-      -webkit-transform: translate(0, -75vh) rotate(0);
+      -webkit-transform: translate(var(--wand-home-x, 0px), var(--wand-home-y, -75vh)) rotate(0);
       opacity: 1;
     }
     100% {
@@ -99,7 +99,7 @@
       opacity: 1;
     }
     100% {
-      -webkit-transform: translate(0, -75vh) rotate(0);
+      -webkit-transform: translate(var(--wand-home-x, 0px), var(--wand-home-y, -75vh)) rotate(0);
       opacity: 0;
     }
   }
@@ -125,28 +125,28 @@
     }
   }
   .send-magic.experience-scene {
-    -webkit-animation: sendMagicExperience 0.2s alternate 2 forwards;
+    -webkit-animation: sendMagicExperience calc(0.2s / var(--animation-speed, 1)) alternate 2 forwards;
   }
   .wand-appear.experience-scene {
-    -webkit-animation: showWandExperience 0.9s forwards;
+    -webkit-animation: showWandExperience calc(0.9s / var(--animation-speed, 1)) forwards;
   }
   .wand-disappear.experience-scene {
-    -webkit-animation: hideWandExperience 0.9s forwards;
+    -webkit-animation: hideWandExperience calc(0.9s / var(--animation-speed, 1)) forwards;
   }
   .is-alive.wand.experience-scene{
-    -webkit-animation: wandAliveExperience 0.5s alternate 4 forwards;
+    -webkit-animation: wandAliveExperience calc(0.5s / var(--animation-speed, 1)) alternate 4 forwards;
   }
 
   .is-alive.hat.experience-scene{
-    -webkit-animation: hatAliveExperience 0.5s alternate infinite;
+    -webkit-animation: hatAliveExperience calc(0.5s / var(--animation-speed, 1)) alternate infinite;
   }
   .presentate-hat.experience-scene {
-    -webkit-animation: showHatExperience 1s forwards;
+    -webkit-animation: showHatExperience calc(1s / var(--animation-speed, 1)) forwards;
   }
   .hide-hat.experience-scene {
-    -webkit-animation: hideHatExperience 1s forwards;
+    -webkit-animation: hideHatExperience calc(1s / var(--animation-speed, 1)) forwards;
   }
   .drop-wand.experience-scene {
-    -webkit-animation: dropWandExperience 0.2s alternate 2 forwards;
+    -webkit-animation: dropWandExperience calc(0.2s / var(--animation-speed, 1)) alternate 2 forwards;
   }
 }

@@ -107,14 +107,11 @@ _.extend(magicBlastActor, {
       }
     };
   },
-  showIconFacebook: function () {
-    return this.fireToCenterElement(this.els.iconFacebook, this.iconBlastInit());
-  },
   showIconGit: function () {
     return this.fireToCenterElement(this.els.iconGit, this.iconBlastInit());
   },
-  showIconTwitter: function () {
-    return this.fireToCenterElement(this.els.iconTwitter, this.iconBlastInit());
+  showIconX: function () {
+    return this.fireToCenterElement(this.els.iconX, this.iconBlastInit());
   },
   showIconLinkedin: function () {
     return this.fireToCenterElement(this.els.iconLinkedin, this.iconBlastInit());
@@ -156,7 +153,7 @@ _.extend(magicBlastActor, {
       animation: {
         backgroundColor: '#90CAF9'
       }
-    }, 300);
+    }, 500);
   },
   showEducationCardCambridge: function () {
     var wandPosition = wandActor.getPositions();
@@ -169,11 +166,20 @@ _.extend(magicBlastActor, {
       animation: {
         backgroundColor: '#90CAF9'
       }
-    }, 300);
+    }, 500);
   },
   createTrends: function () {
+    return this.fireToLab(labsActor.getTrends());
+  },
+  createMedilo: function () {
+    return this.fireToLab(labsActor.getMedilo());
+  },
+  createYoutube: function () {
+    return this.fireToLab(labsActor.getYoutube());
+  },
+  fireToLab: function ($card) {
     var wandPosition = wandActor.getPositions();
-    return this.fireToCenterElement(labsActor.getTrends(), {
+    return this.fireToCenterElement($card, {
       init: {
         left: wandPosition.left,
         top: wandPosition.top,
@@ -182,19 +188,9 @@ _.extend(magicBlastActor, {
       animation: {
         backgroundColor: '#90CAF9'
       }
-    }, 300);
+    }, 500);
   },
   createSpaceTraveller: function () {
-    var wandPosition = wandActor.getPositions();
-    return this.fireToCenterElement(labsActor.getSpaceTraveller(), {
-      init: {
-        left: wandPosition.left,
-        top: wandPosition.top,
-        backgroundColor: '#90CAF9'
-      },
-      animation: {
-        backgroundColor: '#90CAF9'
-      }
-    }, 300);
+    return this.fireToLab(labsActor.getSpaceTraveller());
   }
 });

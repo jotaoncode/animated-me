@@ -22,7 +22,7 @@
   }
 
   #hat.hat.education-scene {
-    bottom: -300vh;
+    bottom: -400vh;
     left:2vw;
     width: 5vw;
     opacity: 0;
@@ -30,7 +30,7 @@
   #wand.education-scene {
     opacity: 0;
     position: absolute;
-    bottom: -295vh;
+    bottom: -395vh;
     left:3vw;
     width: 3vw;
     z-index: 0;
@@ -97,7 +97,7 @@
   }
   @-webkit-keyframes showWandEducation {
     0%   {
-      -webkit-transform: translate(0, -80vh) rotate(0);
+      -webkit-transform: translate(var(--wand-home-x, 0px), var(--wand-home-y, -80vh)) rotate(0);
       opacity: 1;
     }
     100% {
@@ -111,7 +111,7 @@
       opacity: 1;
     }
     100% {
-      -webkit-transform: translate(0, -80vh) rotate(0);
+      -webkit-transform: translate(var(--wand-home-x, 0px), var(--wand-home-y, -80vh)) rotate(0);
       opacity: 0;
     }
   }
@@ -137,29 +137,32 @@
     }
   }
   .send-magic.education-scene {
-    -webkit-animation: sendMagicEducation 0.2s alternate 2 forwards;
+    -webkit-animation: sendMagicEducation calc(0.2s / var(--animation-speed, 1)) alternate 2 forwards;
+  }
+  .send-magic-stream.education-scene {
+    -webkit-animation: sendMagicEducation calc(0.2s / var(--animation-speed, 1)) alternate infinite;
   }
   .wand-appear.education-scene {
-    -webkit-animation: showWandEducation 0.9s forwards;
+    -webkit-animation: showWandEducation calc(0.9s / var(--animation-speed, 1)) forwards;
   }
   .wand-disappear.education-scene {
-    -webkit-animation: hideWandEducation 0.9s forwards;
+    -webkit-animation: hideWandEducation calc(0.9s / var(--animation-speed, 1)) forwards;
   }
   .is-alive.wand.education-scene{
-    -webkit-animation: wandAliveEducation 0.5s alternate 4 forwards;
+    -webkit-animation: wandAliveEducation calc(0.5s / var(--animation-speed, 1)) alternate 4 forwards;
   }
 
   .is-alive.hat.education-scene{
-    -webkit-animation: hatAliveEducation 0.5s alternate infinite;
+    -webkit-animation: hatAliveEducation calc(0.5s / var(--animation-speed, 1)) alternate infinite;
   }
   .presentate-hat.education-scene {
-    -webkit-animation: showHatEducation 1s forwards;
+    -webkit-animation: showHatEducation calc(1s / var(--animation-speed, 1)) forwards;
   }
   .hide-hat.education-scene {
-    -webkit-animation: hideHatEducation 1s forwards;
+    -webkit-animation: hideHatEducation calc(1s / var(--animation-speed, 1)) forwards;
   }
   .drop-wand.education-scene {
-    -webkit-animation: dropWandEducation 0.2s alternate 2 forwards;
+    -webkit-animation: dropWandEducation calc(0.2s / var(--animation-speed, 1)) alternate 2 forwards;
   }
 
 }

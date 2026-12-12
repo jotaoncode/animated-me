@@ -74,7 +74,7 @@
   }
   @-webkit-keyframes showWandSkills {
     0%   {
-      -webkit-transform: translate(0, -70vh) rotate(0);
+      -webkit-transform: translate(var(--wand-home-x, 0px), var(--wand-home-y, -70vh)) rotate(0);
       opacity: 1;
     }
     100% {
@@ -88,7 +88,7 @@
       opacity: 1;
     }
     100% {
-      -webkit-transform: translate(0, -70vh) rotate(0);
+      -webkit-transform: translate(var(--wand-home-x, 0px), var(--wand-home-y, -70vh)) rotate(0);
       opacity: 0;
     }
   }
@@ -114,28 +114,28 @@
     }
   }
   .send-magic.skills-scene {
-    -webkit-animation: sendMagicSkills 0.2s alternate 2 forwards;
+    -webkit-animation: sendMagicSkills calc(0.2s / var(--animation-speed, 1)) alternate 2 forwards;
   }
   .wand-appear.skills-scene {
-    -webkit-animation: showWandSkills 0.9s forwards;
+    -webkit-animation: showWandSkills calc(0.9s / var(--animation-speed, 1)) forwards;
   }
   .wand-disappear.skills-scene {
-    -webkit-animation: hideWandSkills 0.9s forwards;
+    -webkit-animation: hideWandSkills calc(0.9s / var(--animation-speed, 1)) forwards;
   }
   .is-alive.wand.skills-scene{
-    -webkit-animation: wandAliveSkills 0.5s alternate 4 forwards;
+    -webkit-animation: wandAliveSkills calc(0.5s / var(--animation-speed, 1)) alternate 4 forwards;
   }
 
   .is-alive.hat.skills-scene{
-    -webkit-animation: hatAliveSkills 0.5s alternate infinite;
+    -webkit-animation: hatAliveSkills calc(0.5s / var(--animation-speed, 1)) alternate infinite;
   }
   .presentate-hat.skills-scene {
-    -webkit-animation: showHatSkills 1s forwards;
+    -webkit-animation: showHatSkills calc(1s / var(--animation-speed, 1)) forwards;
   }
   .hide-hat.skills-scene {
-    -webkit-animation: hideHatSkills 1s forwards;
+    -webkit-animation: hideHatSkills calc(1s / var(--animation-speed, 1)) forwards;
   }
   .drop-wand.skills-scene {
-    -webkit-animation: dropWandSkills 0.2s alternate 2 forwards;
+    -webkit-animation: dropWandSkills calc(0.2s / var(--animation-speed, 1)) alternate 2 forwards;
   }
 }

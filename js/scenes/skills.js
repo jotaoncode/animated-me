@@ -49,6 +49,6 @@ _.extend(skillsScene, {
         //self.els.skip.hide();
         self.finishedAnimation(scenes.skills);
       }).done();
-    }, 1000);
+    }, scaleTime(1000));
   }
 });

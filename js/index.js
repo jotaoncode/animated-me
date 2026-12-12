@@ -21,10 +21,10 @@ function asignScrollMovements() {
         skillsScene.start();
         break;
       case 3:
-        educationScene.start();
+        labsScene.start();
         break;
       case 4:
-        labsScene.start();
+        educationScene.start();
         break;
     }
   });

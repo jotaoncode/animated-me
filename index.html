@@ -5,7 +5,7 @@
     <meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width" />
     <title>Jota</title>
      <link rel="stylesheet" href="./node_modules/timelinejs/build/css/timeline.css">
-     <link rel="stylesheet" href="./node_modules/materialize-css/bin/materialize.css">
+     <link rel="stylesheet" href="./node_modules/materialize-css/dist/css/materialize.css">
      <link rel="stylesheet" href="./styles/commons.css">
      <link rel="stylesheet" href="./styles/desktop/card.css">
      <link rel="stylesheet" href="./styles/desktop/experience.css">
@@ -126,16 +126,13 @@
                     <li class="icons">
                       <div class="profile-icon-contact">
                         <a href="#">
-                          <span class="facebook sprite"></span>
-                        </a>
-                        <a href="#">
                           <span class="linkedin sprite"></span>
                         </a>
                         <a href="#">
                           <span class="git-small sprite"></span>
                         </a>
                         <a href="#">
-                          <span class="twitter sprite"></span>
+                          <span class="x-social" title="X"></span>
                         </a>
                       </div>
                     </li>
@@ -231,17 +228,107 @@
               <span class="browserify sprite "></span>
             </div>
           </div>
+          <div class="row cloud-native">
+          <div class="cloud-skills">
+            <div class="skill-logo"><img src="./assets/skills/docker.svg" alt=""><span>Docker</span></div>
+            <div class="skill-logo"><img src="./assets/skills/kubernetes.svg" alt=""><span>Kubernetes</span></div>
+            <div class="skill-logo"><img src="./assets/skills/helm.svg" alt=""><span>Helm</span></div>
+            <div class="skill-logo"><img src="./assets/skills/argo.svg" alt=""><span>Argo</span></div>
+            <div class="skill-logo"><img src="./assets/skills/go.svg" alt=""><span>Go</span></div>
+          </div>
+          <div class="certifications">
+            <h5 class="certifications-title">Certifications</h5>
+            <div class="chip" title="Certified Kubernetes Application Developer"><img src="./assets/skills/kubernetes.svg" alt="">CKAD</div>
+            <div class="chip" title="Certified Kubernetes Administrator"><img src="./assets/skills/kubernetes.svg" alt="">CKA</div>
+            <div class="chip" title="Kubernetes and Cloud Native Associate"><img src="./assets/skills/kubernetes.svg" alt="">KCNA</div>
+            <div class="chip" title="Kubernetes and Cloud Native Security Associate"><img src="./assets/skills/kubernetes.svg" alt="">KCSA</div>
+            <div class="chip" title="Certified Kubernetes Security Specialist"><img src="./assets/skills/kubernetes.svg" alt="">CKS</div>
+            <div class="chip kubestronaut" title="Kubestronaut: holder of all five Kubernetes certifications"><img src="./assets/skills/kubernetes.svg" alt="">Kubestronaut</div>
+            <div class="chip" title="AWS Fundamentals">AWS Fundamentals</div>
+          </div>
+          </div>
         </section>
         <div class="next-page article-2">
           <a href="#" class="next-article" data-article="3"><i class="material-icons">keyboard_arrow_down</i></a>
         </div>
     </article>
-    <article id="education" class="row indigo lighten-3 education">
+    <article id="labs" class="row  indigo lighten-3 labs">
       <div class="skip-animation article-3">
-        <a href="#" data-article="0" id="skip-education-animation"><i class="material-icons">highlight_off</i><span>Skip Animation</span></a>
+        <a href="#" data-article="0" id="skip-labs-animation"><i class="material-icons">highlight_off</i><span>Skip Animation</span></a>
       </div>
       <div class="back-page article-3">
         <a href="#" class="back-article" data-article="2"><i class="material-icons">keyboard_arrow_up</i></a>
+      </div>
+      <div class="col s12 m9 l12">
+        <div class="section">
+          <h2 class="labs-title">Labs</h2>
+          <div class="labs-list">
+            <div class="lab-content labs-space-traveller">
+              <div class="lab-media">
+                <span class="sprite space-traveller"></span>
+              </div>
+              <div class="lab-body">
+                <h5 class="lab-title">Space traveller</h5>
+                <p class="lab-description">This is a little space ship to travell around the space.</p>
+                <p class="technologies red-text">Phaser Gulp Browserify</p>
+                <div class="source-lab">
+                  <a href="#"><i class="material-icons">launch</i>Demo</a>
+                  <a href="#"><span class="git-smaller sprite"></span></a>
+                </div>
+              </div>
+            </div>
+            <div class="lab-content labs-trends">
+              <div class="lab-media">
+                <span class="sprite trends"></span>
+              </div>
+              <div class="lab-body">
+                <h5 class="lab-title">Trends</h5>
+                <p class="lab-description">Trends of keywords to show to the client, in the order specified by the server.</p>
+                <p class="technologies red-text">Backbone, Marionette, CSS3.</p>
+                <div class="source-lab">
+                  <a href="#"><i class="material-icons">launch</i>Demo</a>
+                  <a href="#"><span class="git-smaller sprite"></span></a>
+                </div>
+              </div>
+            </div>
+            <div class="lab-content labs-medilo">
+              <div class="lab-media lab-video">
+                <iframe src="https://www.youtube.com/embed/vluBliVu29U" title="MediloIO demo video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              </div>
+              <div class="lab-body">
+                <h5 class="lab-title">MediloIO</h5>
+                <p class="lab-description">A mobile application to track and measure the accomplishment of goals.</p>
+                <p class="technologies red-text">React Native, D3.</p>
+                <div class="source-lab">
+                  <a href="https://www.youtube.com/watch?v=vluBliVu29U" target="_blank" rel="noopener noreferrer"><i class="material-icons">launch</i>Watch on YouTube</a>
+                </div>
+              </div>
+            </div>
+            <div class="lab-content labs-youtube">
+              <div class="lab-media">
+                <img class="lab-logo" src="./assets/labs/youtube.svg" alt="">
+              </div>
+              <div class="lab-body">
+                <h5 class="lab-title">jotaoncode on YouTube</h5>
+                <p class="lab-description">My YouTube channel, running since 2020.</p>
+                <div class="source-lab">
+                  <a href="https://www.youtube.com/@jotaoncode8678" target="_blank" rel="noopener noreferrer"><i class="material-icons">launch</i>Visit the channel</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="next-page article-3">
+        <a href="#" class="next-article" data-article="4"><i class="material-icons">keyboard_arrow_down</i></a>
+      </div>
+    </article>
+    <article id="education" class="row indigo lighten-3 education">
+      <div class="skip-animation article-4">
+        <a href="#" data-article="0" id="skip-education-animation"><i class="material-icons">highlight_off</i><span>Skip Animation</span></a>
+      </div>
+      <div class="back-page article-4">
+        <a href="#" class="back-article" data-article="3"><i class="material-icons">keyboard_arrow_up</i></a>
       </div>
       <h2 class="education-title">Education</h2>
       <section class="section section-utn z-depth-2">
@@ -284,72 +371,9 @@
           </div>
         </div>
       </section>
-      <div class="next-page article-3">
-        <a href="#" class="next-article" data-article="4"><i class="material-icons">keyboard_arrow_down</i></a>
-      </div>
-    </article>
-    <article id="labs" class="row  indigo lighten-3 labs">
-      <div class="skip-animation article-4">
-        <a href="#" data-article="0" id="skip-labs-animation"><i class="material-icons">highlight_off</i><span>Skip Animation</span></a>
-      </div>
-      <div class="back-page article-4">
-        <a href="#" class="back-article" data-article="3"><i class="material-icons">keyboard_arrow_up</i></a>
-      </div>
-      <div class="col s12 m9 l12">
-        <div class="section">
-          <h2 class="labs-title">Labs</h2>
-          <section>
-            <div class="row lab-content labs-space-traveller">
-              <div class="col s12 m12 l12">
-                <div class="row">
-                  <div class="col s4 m4 l2">
-                    <span class="sprite space-traveller"></span>
-                  </div>
-                  <div class="col s8 m8 l10">
-                    <h5 class="lab-title">Space traveller</h5>
-                    <p class="lab-description">This is a little space ship to travell around the space.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="row">
-                <div class="col s12 m12 l12">
-                  <p class="technologies red-text">Phaser Gulp Browserify</p>
-                  <div class="source-lab">
-                    <a href="#"><i class="material-icons">launch</i>Demo</a>
-                    <a href="#"><span class="git-smaller sprite"></span></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-          <section>
-            <div class="row lab-content labs-trends">
-              <div class="col s12 m12 l12">
-                <div class="row">
-                  <div class="col s4 m4 l2">
-                    <span class="sprite trends picture-description"></span>
-                  </div>
-                  <div class="col s8 m8 l10">
-                    <h5 class="lab-title">Trends</h5>
-                    <p class="lab-description">Trends of keywords to show to the client, in the order specified by the server.</ labs-trendsp>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="col s12 m12 l12">
-                    <p class="technologies red-text">Backbone, Marionette, CSS3.</p>
-                    <div class="source-lab">
-                      <a href="#"><i class="material-icons">launch</i>Demo</a>
-                      <a href="#"><span class="git-smaller sprite"></span></a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
     </article>
     <script type="text/javascript" src="./vendors.js"></script>
+    <script type="text/javascript" src="./js/speed.js"></script>
     <script type="text/javascript" src="./node_modules/timelinejs/build/js/timeline.js"></script>
     <script type="text/javascript" src="./node_modules/timelinejs/build/js/storyjs-embed.js"></script>
     <script type="text/javascript" src="./js/actor.js"></script>

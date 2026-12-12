@@ -44,14 +44,12 @@ _.extend(animationCardScene, {
       .then(cardActor.showMail.bind(cardActor), self.endAnimation.bind(self))
       .then(cardActor.showLocation.bind(cardActor), self.endAnimation.bind(self))
       .then(wandActor.sendMagicIcons.bind(wandActor), self.endAnimation.bind(self))
-      .then(magicBlastActor.showIconFacebook.bind(magicBlastActor), self.endAnimation.bind(self))
-      .then(cardActor.showIconFacebook.bind(cardActor), self.endAnimation.bind(self))
       .then(magicBlastActor.showIconLinkedin.bind(magicBlastActor), self.endAnimation.bind(self))
       .then(cardActor.showIconLinkedin.bind(cardActor), self.endAnimation.bind(self))
       .then(magicBlastActor.showIconGit.bind(magicBlastActor), self.endAnimation.bind(self))
       .then(cardActor.showIconGit.bind(cardActor), self.endAnimation.bind(self))
-      .then(magicBlastActor.showIconTwitter.bind(magicBlastActor), self.endAnimation.bind(self))
-      .then(cardActor.showIconTwitter.bind(cardActor), self.endAnimation.bind(self))
+      .then(magicBlastActor.showIconX.bind(magicBlastActor), self.endAnimation.bind(self))
+      .then(cardActor.showIconX.bind(cardActor), self.endAnimation.bind(self))
       .then(wandActor.finish.bind(wandActor), self.endAnimation.bind(self))
       .then(wizardHatActor.finish.bind(wizardHatActor), self.endAnimation.bind(self))
       .then(function () {
@@ -62,6 +60,6 @@ _.extend(animationCardScene, {
       .catch(function () {
         console.log(arguments);
       }).done();
-    }, 1000);
+    }, scaleTime(1000));
   }
 });

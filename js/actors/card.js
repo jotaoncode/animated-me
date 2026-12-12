@@ -83,12 +83,6 @@ _.extend(cardActor, {
     });
     return def.promise;
   },
-  showIconFacebook: function () {
-    var self = this;
-    return this.runAnimation(function() {
-      self.els.iconFacebook.removeClass('spin-appear').addClass('spin-appear');
-    }, null);
-  },
   showIconLinkedin: function () {
     var self = this;
     return this.runAnimation(function() {
@@ -101,10 +95,10 @@ _.extend(cardActor, {
       self.els.iconGit.removeClass('spin-appear').addClass('spin-appear');
     }, null);
   },
-  showIconTwitter: function () {
+  showIconX: function () {
     var self = this;
     return this.runAnimation(function() {
-      self.els.iconTwitter.removeClass('spin-appear').addClass('spin-appear');
+      self.els.iconX.removeClass('spin-appear').addClass('spin-appear');
     }, null);
   },
   showLocation: function () {
@@ -134,10 +128,7 @@ _.extend(cardActor, {
     this.els.locationContact.show().css({opacity:1});
     this.els.locationContactIcon.show().css({opacity:1});
     this.els.activity.text("Web Application Developer");
-    this.els.iconFacebook.show().css({
-      opacity:1
-    });
-    this.els.iconTwitter.show().css({
+    this.els.iconX.show().css({
       opacity:1
     });
     this.els.iconLinkedin.show().css({
